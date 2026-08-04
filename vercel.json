@@ -1,11 +1,9 @@
 {
   "services": {
     "frontend": {
-      "name": "frontend",
       "framework": "vite"
     },
     "backend": {
-      "name": "backend",
       "framework": "express",
       "entrypoint": "backend/server.js"
     }
